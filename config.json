@@ -1,0 +1,12 @@
+{
+  "role_name": "General Interview",
+  "question_count": 25,
+  "timing_rules": {
+    "duration_minutes": 30
+  },
+  "scoring_rules": {
+    "technical_weight": 0.7,
+    "behavioral_weight": 0.3,
+    "passing_score": 50
+  }
+}

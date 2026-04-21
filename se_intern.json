@@ -1,0 +1,9 @@
+{
+  "role_name": "Software Engineer Intern",
+  "timing_rules": { "duration": 45, "warning": 5 },
+  "scoring_rules": {
+    "technical_weight": 0.8,
+    "behavioral_weight": 0.2,
+    "passing_score": 70
+  }
+}

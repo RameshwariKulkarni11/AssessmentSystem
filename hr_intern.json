@@ -1,0 +1,9 @@
+{
+  "role_name": "HR Intern",
+  "timing_rules": { "duration": 30, "warning": 2 },
+  "scoring_rules": {
+    "technical_weight": 0.3,
+    "behavioral_weight": 0.7,
+    "passing_score": 60
+  }
+}
